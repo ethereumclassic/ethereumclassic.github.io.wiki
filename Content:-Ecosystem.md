@@ -4,7 +4,7 @@
 | :---: | :---: | :---:|
 | [Ethereum Classic](https://blockscout.com/etc/mainnet/) Mainnet | Proof-of-Work (PoW)| Ethash |
 | [Astor](https://astor.host/) Testnet | Proof-of-Work (PoW)| Keccak256 |
-| [{Görli|Kotti}](https://github.com/goerli/testnet) Testnet | Proof-of-Authority (PoA)| Reputation |
+| [Görli & Kotti](https://github.com/goerli/testnet) Testnet | Proof-of-Authority (PoA)| Reputation |
 | [Mordor](https://github.com/eth-classic/mordor) Testnet | Proof-of-Work (PoW) | Ethash |
 
 ## Network Clients
