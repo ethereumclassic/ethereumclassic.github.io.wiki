@@ -4,9 +4,8 @@
 | --- | :---: | ---:|
 | [Ethereum Classic](https://blockscout.com/etc/mainnet/) Mainnet | Proof-of-Work (PoW)| Ethash |
 | [Astor](https://astor.host/) Testnet | Proof-of-Work (PoW)| Keccak256 |
-| Görli Testnet | Proof-of-Authority (PoA)| Reputation |
-| Kotti Testnet | Proof-of-Authority (PoA)| Reputation |
-| Mordor Testnet | Proof-of-Work (PoW) | Ethash |
+| [Kotti](https://github.com/goerli/testnet) Testnet | Proof-of-Authority (PoA)| Reputation |
+| [Mordor](https://github.com/eth-classic/mordor) Testnet | Proof-of-Work (PoW) | Ethash |
 
 ## Network Clients
 
@@ -22,7 +21,7 @@
 
 ## Blockchain Utilities
 
-| Mainnet Block Explorers |
+| Ethereum Classic Mainnet Block Explorers |
 | --- |
 | [BlockScout.com](https://blockscout.com/etc/mainnet/) |
 | [ETCBlockExplorer.com](https://etcblockexplorer.com/home) |
@@ -30,13 +29,11 @@
 | [Expedition.dev](https://expedition.dev/?network=mainnet) |
 | [MinerGate.com](https://minergate.com/blockchain/etc/blocks) |
 
-| Testnet Block Explorers | Network|
-| --- | ---: |
-| [ETCCoopExplorer.com](http://mordor.etccoopexplorer.com/) | Mordor |
-| [ETCBlockExplorer.com](https://etcblockexplorer.com/home) |
-| [ETCPlanet.org](https://etcplanet.org/) |
-| [Expedition.dev](https://expedition.dev/?network=mainnet) |
-| [MinerGate.com](https://minergate.com/blockchain/etc/blocks) |
+| ETC Testnet | Block Explorers| Monitor | Faucet |
+| --- | :---: | :---: | ---: |
+| [Astor](https://astor.host/) Testnet | [Astor Explorer](https://explore.astor.host/)| No |
+| [Kotti](https://github.com/goerli/testnet) Testnet | [ETC Coop](https://kotti.etccoopexplorer.com/)| [Kotti Stats](http://stats.kotti.goerli.net/) |
+| Mordor | [ETC Coop](https://mordor.etccoopexplorer.com/) | [Yes](http://mordor.canhaz.net/) |
 
 | Network Monitoring |
 | --- |
