@@ -21,17 +21,10 @@
 
 ## Blockchain Utilities
 
-| [Ethereum Classic](https://github.com/ethereumclassic) Mainnet Block Explorers |
-| --- |
-| [BlockScout.com](https://blockscout.com/etc/mainnet/) |
-| [ETCBlockExplorer.com](https://etcblockexplorer.com/home) |
-| [ETCPlanet.org](https://etcplanet.org/) |
-| [Expedition.dev](https://expedition.dev/?network=mainnet) |
-| [MinerGate.com](https://minergate.com/blockchain/etc/blocks) |
-
-| ETC Testnet | Block Explorers| Monitor | Faucet |
+| Network | Block Explorers| Monitor | Faucet |
 | --- | :---: | :---: | ---: |
-| [Astor](https://astor.host/) | [Astor Explorer](https://explore.astor.host/)| [Astor Stats](https://stats.astor.host/) | No |
+| [Ethereum Classic](https://github.com/ethereumclassic) | [BlockScout](https://blockscout.com/etc/mainnet/), [ETCBlockExplorer](https://etcblockexplorer.com/home), [ETCPlanet](https://etcplanet.org/), [Expedition](https://expedition.dev/?network=mainnet), [MinerGate](https://minergate.com/blockchain/etc/blocks) | x | x |
+| [Astor](https://astor.host/) | [Astor Explorer](https://explore.astor.host/) | [Astor Stats](https://stats.astor.host/) | x |
 | [Kotti](https://github.com/goerli/testnet) | [BlockScout](https://kotti.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=kotti) | [Kotti Stats](http://stats.kotti.goerli.net/) | [Yes](http://kottifaucet.me/) |
 | [Mordor](https://github.com/eth-classic/mordor) | [BlockScout](https://mordor.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=mordor) | x | [Yes](http://mordor.canhaz.net/) |
 
