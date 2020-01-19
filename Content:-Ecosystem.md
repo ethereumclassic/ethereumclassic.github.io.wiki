@@ -4,8 +4,8 @@
 | --- | :---: | ---:|
 | Ethereum Classic Mainnet | Proof-of-Work (PoW)| Ethash |
 | Astor Testnet | Proof-of-Work (PoW)| Keccak256 |
-| Görli Testnet | Proof-of-Authority (PoA)|  |
-| Kotti Testnet | Proof-of-Authority (PoA)|  |
+| Görli Testnet | Proof-of-Authority (PoA)| Reputation |
+| Kotti Testnet | Proof-of-Authority (PoA)| Reputation |
 | Mordor Testnet | Proof-of-Work (PoW) | Ethash |
 
 ## Network Clients
