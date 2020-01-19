@@ -1,11 +1,11 @@
 ## Ethereum Classic Networks
 
 | Network | Consensus Mechanism | Mining Algorithm |
-| :---: | :---: | :---:|
-| [Ethereum Classic](https://blockscout.com/etc/mainnet/) Mainnet | Proof-of-Work (PoW)| Ethash |
-| [Astor](https://astor.host/) Testnet | Proof-of-Work (PoW)| Keccak256 |
-| [Görli & Kotti](https://github.com/goerli/testnet) Testnet | Proof-of-Authority (PoA)| Reputation |
-| [Mordor](https://github.com/eth-classic/mordor) Testnet | Proof-of-Work (PoW) | Ethash |
+| --- | :---: | :---:|
+| Mainnet: [Ethereum Classic](https://blockscout.com/etc/mainnet/) | Proof-of-Work (PoW)| Ethash |
+| Testnet: [Astor](https://astor.host/) | Proof-of-Work (PoW)| Keccak256 |
+| Testnet: [Görli & Kotti](https://github.com/goerli/testnet) | Proof-of-Authority (PoA)| Reputation |
+| Testnet: [Mordor](https://github.com/eth-classic/mordor) | Proof-of-Work (PoW) | Ethash |
 
 ## Network Clients
 
