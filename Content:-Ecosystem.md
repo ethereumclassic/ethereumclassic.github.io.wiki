@@ -31,9 +31,9 @@
 
 | ETC Testnet | Block Explorers| Monitor | Faucet |
 | --- | :---: | :---: | ---: |
-| [Astor](https://astor.host/) Testnet | [Astor Explorer](https://explore.astor.host/)| [Astor Stats](https://stats.astor.host/) | No |
-| [Kotti](https://github.com/goerli/testnet) Testnet | [BlockScout](https://kotti.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=kotti) | [Kotti Stats](http://stats.kotti.goerli.net/) | [Yes](http://kottifaucet.me/) |
-| [Mordor](https://github.com/eth-classic/mordor) Testnet | [BlockScout](https://mordor.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=mordor) | x | [Yes](http://mordor.canhaz.net/) |
+| [Astor](https://astor.host/) | [Astor Explorer](https://explore.astor.host/)| [Astor Stats](https://stats.astor.host/) | No |
+| [Kotti](https://github.com/goerli/testnet) | [BlockScout](https://kotti.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=kotti) | [Kotti Stats](http://stats.kotti.goerli.net/) | [Yes](http://kottifaucet.me/) |
+| [Mordor](https://github.com/eth-classic/mordor) | [BlockScout](https://mordor.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=mordor) | x | [Yes](http://mordor.canhaz.net/) |
 
 | Network Monitoring |
 | --- |
