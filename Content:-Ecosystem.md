@@ -12,13 +12,13 @@
 
 ## Blockchain Utilities
 
-| Block Explorer |
-| --- |
-| [BlockScout.com](https://blockscout.com/etc/mainnet/) |
-| [ETCBlockExplorer.com](https://etcblockexplorer.com/home) |
-| [ETCPlanet.org](https://etcplanet.org/) |
-| [Expedition.dev](https://expedition.dev/?network=mainnet) |
-| [MinerGate.com](https://minergate.com/blockchain/etc/blocks) |
+| Block Explorer | Supported Network |
+| --- | ---: |
+| [BlockScout.com](https://blockscout.com/etc/mainnet/) | Mainnet |
+| [ETCBlockExplorer.com](https://etcblockexplorer.com/home) | Mainnet |
+| [ETCPlanet.org](https://etcplanet.org/) | Mainnet |
+| [Expedition.dev](https://expedition.dev/?network=mainnet) | Mainnet |
+| [MinerGate.com](https://minergate.com/blockchain/etc/blocks) | Mainnet |
 
 | Network Monitoring |
 | --- |
