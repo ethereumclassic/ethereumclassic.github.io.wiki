@@ -2,8 +2,8 @@
 
 | Network | Consensus Mechanism | Mining Algorithm |
 | --- | :---: | ---:|
-| Ethereum Classic Mainnet | Proof-of-Work (PoW)| Ethash |
-| Astor Testnet | Proof-of-Work (PoW)| Keccak256 |
+| [Ethereum Classic Mainnet](https://blockscout.com/etc/mainnet/) | Proof-of-Work (PoW)| Ethash |
+| [Astor](https://astor.host/) Testnet | Proof-of-Work (PoW)| Keccak256 |
 | Görli Testnet | Proof-of-Authority (PoA)| Reputation |
 | Kotti Testnet | Proof-of-Authority (PoA)| Reputation |
 | Mordor Testnet | Proof-of-Work (PoW) | Ethash |
