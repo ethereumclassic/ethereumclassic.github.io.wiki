@@ -7,17 +7,17 @@
 | Testnet: [Görli & Kotti](https://github.com/goerli/testnet) | Proof-of-Authority (PoA)| Reputation |
 | Testnet: [Mordor](https://github.com/eth-classic/mordor) | Proof-of-Work (PoW) | Ethash |
 
-## Network Clients
+## Ethereum Classic Network Clients
 
 | Client Name | Status |
 | --- | ---:|
-| [Emerald Wallet](https://github.com/emeraldpay/emerald-wallet) | Active |
-| [Geth Classic](https://github.com/etclabscore/go-ethereum) | Active |
-| [Hyperledger Besu](https://besu.hyperledger.org/) | Active |
-| [Mantis](https://github.com/input-output-hk/mantis) | *Deprecated* |
-| [Mist Classic](https://github.com/ethereumproject/mist) | *Deprecated* |
-| [Multi-Geth](https://github.com/multi-geth/multi-geth) | Active |
-| [Parity Ethereum](https://github.com/paritytech/parity-ethereum) | Active |
+| [Emerald Wallet](https://github.com/emeraldpay/emerald-wallet) | Current |
+| [Geth Classic](https://github.com/etclabscore/go-ethereum) | *Deprecated with Aztlán Upgrade* |
+| [Hyperledger Besu](https://besu.hyperledger.org/) | Current |
+| [Mantis](https://github.com/input-output-hk/mantis) | *Deprecated with Agharta Upgrade* |
+| [Mist Classic](https://github.com/ethereumproject/mist) | *Obsolete* |
+| [Multi-Geth](https://github.com/multi-geth/multi-geth) | Current |
+| [Parity Ethereum](https://github.com/paritytech/parity-ethereum) | Current |
 
 ## Blockchain Utilities
 
