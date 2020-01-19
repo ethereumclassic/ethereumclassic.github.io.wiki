@@ -4,7 +4,7 @@
 | :---: | :---: | :---:|
 | [Ethereum Classic](https://blockscout.com/etc/mainnet/) Mainnet | Proof-of-Work (PoW)| Ethash |
 | [Astor](https://astor.host/) Testnet | Proof-of-Work (PoW)| Keccak256 |
-| [Kotti](https://github.com/goerli/testnet) Testnet | Proof-of-Authority (PoA)| Reputation |
+| [{Görli|Kotti}](https://github.com/goerli/testnet) Testnet | Proof-of-Authority (PoA)| Reputation |
 | [Mordor](https://github.com/eth-classic/mordor) Testnet | Proof-of-Work (PoW) | Ethash |
 
 ## Network Clients
@@ -31,9 +31,9 @@
 
 | ETC Testnet | Block Explorers| Monitor | Faucet |
 | --- | :---: | :---: | ---: |
-| [Astor](https://astor.host/) Testnet | [Astor Explorer](https://explore.astor.host/)| No |
-| [Kotti](https://github.com/goerli/testnet) Testnet | [ETC Coop](https://kotti.etccoopexplorer.com/)| [Kotti Stats](http://stats.kotti.goerli.net/) |
-| Mordor | [ETC Coop](https://mordor.etccoopexplorer.com/) | [Yes](http://mordor.canhaz.net/) |
+| [Astor](https://astor.host/) Testnet | [Astor Explorer](https://explore.astor.host/)| [Astor Stats](https://stats.astor.host/) | No |
+| [Kotti](https://github.com/goerli/testnet) Testnet | [BlockScout](https://kotti.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=kotti) | [Kotti Stats](http://stats.kotti.goerli.net/) | [Yes](http://kottifaucet.me/) |
+| Mordor | [BlockScout](https://mordor.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=mordor) | [Yes](http://mordor.canhaz.net/) |
 
 | Network Monitoring |
 | --- |
