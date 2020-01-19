@@ -2,7 +2,7 @@
 
 | Network | Consensus Mechanism | Mining Algorithm |
 | --- | :---: | :---:|
-| Mainnet: [Ethereum Classic](https://blockscout.com/etc/mainnet/) | Proof-of-Work (PoW)| Ethash |
+| Mainnet: [Ethereum Classic](https://github.com/ethereumclassic) | Proof-of-Work (PoW)| Ethash |
 | Testnet: [Astor](https://astor.host/) | Proof-of-Work (PoW)| Keccak256 |
 | Testnet: [Görli & Kotti](https://github.com/goerli/testnet) | Proof-of-Authority (PoA)| Reputation |
 | Testnet: [Mordor](https://github.com/eth-classic/mordor) | Proof-of-Work (PoW) | Ethash |
@@ -21,7 +21,7 @@
 
 ## Blockchain Utilities
 
-| Ethereum Classic Mainnet Block Explorers |
+| [Ethereum Classic](https://github.com/ethereumclassic) Mainnet Block Explorers |
 | --- |
 | [BlockScout.com](https://blockscout.com/etc/mainnet/) |
 | [ETCBlockExplorer.com](https://etcblockexplorer.com/home) |
