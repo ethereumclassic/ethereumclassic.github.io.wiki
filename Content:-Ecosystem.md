@@ -1,3 +1,11 @@
+## Ethereum Classic
+- [Discord](https://discordapp.com/invite/HW4GckH)
+- [ECIPs](https://ecips.ethereumclassic.org/)
+- [Github](https://github.com/ethereumclassic)
+- [Reddit](https://www.reddit.com/r/EthereumClassic/)
+- [Telegram](https://telegram.me/ethclassic)
+- [Twitter](https://twitter.com/eth_classic)
+
 ## Ethereum Classic Networks
 
 | Network | Consensus Mechanism | Mining Algorithm |
@@ -19,11 +27,11 @@
 | [Multi-Geth](https://github.com/multi-geth/multi-geth) | Current |
 | [Parity Ethereum](https://github.com/paritytech/parity-ethereum) | Current |
 
-## Blockchain Utilities
+## Ethereum Classic Blockchain Utilities
 
 | Network | Block Explorers| Monitor | Faucet |
 | :---: | :---: | :---: | :---: |
-| [Ethereum Classic](https://github.com/ethereumclassic) | [BlockScout](https://blockscout.com/etc/mainnet/), [ETCBlockExplorer](https://etcblockexplorer.com/home), [ETCPlanet](https://etcplanet.org/), [Expedition](https://expedition.dev/?network=mainnet), [MinerGate](https://minergate.com/blockchain/etc/blocks) | [ETCNodes](https://etcnodes.org/), [ETCStatus](https://etcstatus.live/) | x |
+| [Ethereum Classic](https://github.com/ethereumclassic) | [BlockScout](https://blockscout.com/etc/mainnet/), [Emerald Receipt](https://receipt.emeraldpay.io/) [ETCBlockExplorer](https://etcblockexplorer.com/home), [ETCPlanet](https://etcplanet.org/), [Expedition](https://expedition.dev/?network=mainnet), [MinerGate](https://minergate.com/blockchain/etc/blocks), [Tokenview](https://etc.tokenview.com/en/) | [2Miners](https://2miners.com/etc-stats/), [Emerald Insights](https://insights.emeraldpay.io/), [ETCNodes](https://etcnodes.org/), [ETCStatus](https://etcstatus.live/) | x |
 | [Astor](https://astor.host/) | [Astor Explorer](https://explore.astor.host/) | [Astor Stats](https://stats.astor.host/) | x |
 | [Kotti](https://github.com/goerli/testnet) | [BlockScout](https://kotti.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=kotti) | [Kotti Stats](http://stats.kotti.goerli.net/) | [Yes](http://kottifaucet.me/) |
 | [Mordor](https://github.com/eth-classic/mordor) | [BlockScout](https://mordor.etccoopexplorer.com/), [Expedition](https://expedition.dev/?network=mordor) | x | [Yes](http://mordor.canhaz.net/) |
