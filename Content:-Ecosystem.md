@@ -1,7 +1,7 @@
 ## Ethereum Classic Networks
 
 | Network | Consensus Mechanism | Mining Algorithm |
-| --- | :---: | ---:|
+| :---: | :---: | :---:|
 | [Ethereum Classic](https://blockscout.com/etc/mainnet/) Mainnet | Proof-of-Work (PoW)| Ethash |
 | [Astor](https://astor.host/) Testnet | Proof-of-Work (PoW)| Keccak256 |
 | [Kotti](https://github.com/goerli/testnet) Testnet | Proof-of-Authority (PoA)| Reputation |
