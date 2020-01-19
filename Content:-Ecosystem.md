@@ -10,7 +10,7 @@
 ## Ethereum Classic Network Clients
 
 | Client Name | Status |
-| --- | ---:|
+| :---: | :---:|
 | [Emerald Wallet](https://github.com/emeraldpay/emerald-wallet) | Current |
 | [Geth Classic](https://github.com/etclabscore/go-ethereum) | *Deprecated with Aztlán Upgrade* |
 | [Hyperledger Besu](https://besu.hyperledger.org/) | Current |
