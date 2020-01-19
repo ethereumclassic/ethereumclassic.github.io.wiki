@@ -1,14 +1,12 @@
 ## Ethereum Classic Networks
 
 | Network | Consensus Mechanism | Mining Algorithm |
-| --- | :---:| ---:|
-| Ethereum Classic Mainnet | [Proof-of-Work](https://en.bitcoinwiki.org/wiki/Proof-of-work) (PoW)| [Ethash](https://en.bitcoinwiki.org/wiki/Ethash) |
-| [Geth Classic](https://github.com/etclabscore/go-ethereum) | Active |
-| [Hyperledger Besu](https://besu.hyperledger.org/) | Active |
-| [Mantis](https://github.com/input-output-hk/mantis) | *Deprecated* |
-| [Mist Classic](https://github.com/ethereumproject/mist) | *Deprecated* |
-| [Multi-Geth](https://github.com/multi-geth/multi-geth) | Active |
-| [Parity Ethereum](https://github.com/paritytech/parity-ethereum) | Active |
+| --- | :---: | ---:|
+| Ethereum Classic Mainnet | Proof-of-Work (PoW)| Ethash |
+| Astor Testnet | Proof-of-Work (PoW)| Keccak256 |
+| Görli Testnet | Proof-of-Authority (PoA)|  |
+| Kotti Testnet | Proof-of-Authority (PoA)|  |
+| Mordor Testnet | Proof-of-Work (PoW) | Ethash |
 
 ## Network Clients
 
@@ -24,13 +22,21 @@
 
 ## Blockchain Utilities
 
-| Block Explorer | Supported Network |
+| Mainnet Block Explorers |
+| --- |
+| [BlockScout.com](https://blockscout.com/etc/mainnet/) |
+| [ETCBlockExplorer.com](https://etcblockexplorer.com/home) |
+| [ETCPlanet.org](https://etcplanet.org/) |
+| [Expedition.dev](https://expedition.dev/?network=mainnet) |
+| [MinerGate.com](https://minergate.com/blockchain/etc/blocks) |
+
+| Testnet Block Explorers | Network|
 | --- | ---: |
-| [BlockScout.com](https://blockscout.com/etc/mainnet/) | Mainnet |
-| [ETCBlockExplorer.com](https://etcblockexplorer.com/home) | Mainnet |
-| [ETCPlanet.org](https://etcplanet.org/) | Mainnet |
-| [Expedition.dev](https://expedition.dev/?network=mainnet) | Mainnet |
-| [MinerGate.com](https://minergate.com/blockchain/etc/blocks) | Mainnet |
+| [ETCCoopExplorer.com](http://mordor.etccoopexplorer.com/) | Mordor |
+| [ETCBlockExplorer.com](https://etcblockexplorer.com/home) |
+| [ETCPlanet.org](https://etcplanet.org/) |
+| [Expedition.dev](https://expedition.dev/?network=mainnet) |
+| [MinerGate.com](https://minergate.com/blockchain/etc/blocks) |
 
 | Network Monitoring |
 | --- |
