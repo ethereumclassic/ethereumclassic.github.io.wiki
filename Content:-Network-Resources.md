@@ -1,5 +1,5 @@
 # Resources
-## Network Resources
+# Network Resources
 
 ## Ethereum Virtual Machine Networks
 
