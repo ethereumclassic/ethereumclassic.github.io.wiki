@@ -1,11 +1,11 @@
 #Ethereum Classic
 
-## Social Channels
+## Community Channels
 - [Discord](https://discordapp.com/invite/HW4GckH)
 - [Github](https://github.com/ethereumclassic)
 - International Community Sites: [Asia](http://ethereumclassicasia.org/), [China](http://ethereumclassic.cn/), [Korea](https://etckorea.modoo.at/), [Korea](https://www.ethereumclassickorea.com/)
 - Kakao: [Korea](https://open.kakao.com/o/gi4uNJ1)
-- Matrix (Dev Chat)[Riot.im](https://riot.im/app/#/room/#ecips:matrix.org)
+- Matrix (Dev Chat): [Riot.im](https://riot.im/app/#/room/#ecips:matrix.org)
 - Podcast: [Let's Talk ETC!](https://www.youtube.com/playlist?list=PLKO8sMfwkZQqGH3Ny2OJ_SRcAvSf_0gx5)
 - Reddit: [r/EthereumClassic](https://www.reddit.com/r/EthereumClassic/)
 - Telegram: [Arabic](https://t.me/EtherClassic_Ar), [China](https://t.me/etczh), [English](https://telegram.me/ethclassic), [English](https://t.me/etcchat), [Español](https://t.me/ethclassicesp), [German](https://t.me/EtherCalssic_de), [Italia](https://t.me/ETC_Italia), [Russia](https://telegram.me/etcrussia), [Russia](https://telegram.me/etcru), [Viet Nam](https://t.me/ETCVietnam)
