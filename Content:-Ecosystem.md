@@ -1,3 +1,16 @@
+# Ethereum Classic
+
+## Brand
+| Ethereum Classic |
+| --- |
+| <img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ethereum_Classic_Logo.svg/800px-Ethereum_Classic_Logo.svg.png"> |
+| website: *https://ethereumclassic.org* |
+| source code repository: *https://github.com/ethereumclassic* |
+| ticker symbol: *ETC* |
+
+
+
+
 # Resources
 
 ## Ethereum Virtual Machine Networks
