@@ -1,5 +1,5 @@
 # Ethereum Classic
-Ethereum Classic is a decentralized development ecosystem which means there is no 'official' team or formal hierarchy. This global development community is a permissionless 'do-ocracy', where anyone can participate. Individuals and teams choose tasks for themselves and execute them. We collective establish [rough consensus](https://en.wikipedia.org/wiki/Rough_consensus) through the [Ethereum Classic Improvement Process (ECIPs)](https://ecips.ethereumclassic.org/).
+Ethereum Classic is a decentralized development ecosystem which means there is no 'official' team or formal hierarchy. This global development community is a permissionless 'do-ocracy', where anyone can participate. Individuals and teams choose tasks for themselves and execute them. We collectively establish [rough consensus](https://en.wikipedia.org/wiki/Rough_consensus) through the [Ethereum Classic Improvement Proposal (ECIP)](https://ecips.ethereumclassic.org/) process.
 
 ## Development Teams
 This is a list of prominent teams that have contributed to Ethereum Classic since the project's genesis block back in July, 2015. The ETC community is grateful for all protocol development efforts. If your team deserve attribution, please reach out to the community via the [ETC discord](https://discordapp.com/invite/HW4GckH).
