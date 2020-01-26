@@ -1,3 +1,5 @@
+# Ethereum Classic
+
 ## Development Teams
 
 | Year | Team Name | Status |
@@ -14,3 +16,4 @@
 | 2019 | [ChainSafe](https://chainsafe.io/) | Active |
 | 2019 | [ETC Core](https://etccore.io/) | Active |
 | 2019 | [Hyperledger](https://hyperledger.org/) | Active |
+| 2019 | [Second State](https://www.secondstate.io/) | Active |
