@@ -24,8 +24,8 @@ source: [EthereumVM.net](https://ethereumvm.net/)
 
 ## Node Deployment Tools & API End Points
 
-- [Bloq Cloud](https://bloq.cloud/)
-- [DappNode](https://dappnode.io/)
-- [Ethercluster](https://www.ethercluster.com/)
-- [NodeHelp](https://node.help/)
-- [QuikNode](https://quiknode.io/)
+- [Bloq Cloud](https://bloq.cloud/) - BloqCloud delivers highly-optimized, always available access to blockchain networks. Connect quickly and scale easily based on your needs -- without having to worry about managing infrastructure.
+- [DappNode](https://dappnode.io/) - DAppNode facilitates running nodes, DApps and hosting P2P networks and economies.
+- [Ethercluster](https://www.ethercluster.com/) - Ethercluster is an open-sourced Ethereum Virtual Machine (EVM) Remote Procedure Call (RPC) providing Ethereum Classic (ETC) and Kotti endpoints for free.
+- [NodeHelp](https://node.help/) - Our easy to use platform & API provides you with access to public blockchains or private distributed ledger technology networks in three clicks. We focus on providing secure, reliable, and scalable node infrastructure.
+- [QuikNode](https://quiknode.io/) - QuikNodes are easy, always on, with a fast internet connection for quick blockchain sync, and you never have to worry about running out of disk space.
