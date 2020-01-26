@@ -11,7 +11,17 @@
 
 source: [EthereumVM.net](https://ethereumvm.net/)
 
+## Network Clients
 
+| Client Name | Status |
+| :---: | :---:|
+| [Emerald Wallet](https://github.com/emeraldpay/emerald-wallet) | Current |
+| [Geth Classic](https://github.com/etclabscore/go-ethereum) | *Obsolete* |
+| [Hyperledger Besu](https://besu.hyperledger.org/) | Current |
+| [Mantis](https://github.com/input-output-hk/mantis) | *Deprecated* |
+| [Mist Classic](https://github.com/ethereumproject/mist) | *Obsolete* |
+| [Multi-Geth](https://github.com/multi-geth/multi-geth) | Current |
+| [Parity Ethereum](https://github.com/paritytech/parity-ethereum) | Current |
 
 
 
@@ -24,20 +34,6 @@ source: [EthereumVM.net](https://ethereumvm.net/)
 https://t.me/ETC_Italia)
 - [Twitter](https://twitter.com/eth_classic)
 - [WeChat](https://weixin.qq.com/g/AkByP4hWL2uFxxPP)
-
-
-
-## Ethereum Classic Network Clients
-
-| Client Name | Status |
-| :---: | :---:|
-| [Emerald Wallet](https://github.com/emeraldpay/emerald-wallet) | Current |
-| [Geth Classic](https://github.com/etclabscore/go-ethereum) | *Deprecated with Aztlán Upgrade* |
-| [Hyperledger Besu](https://besu.hyperledger.org/) | Current |
-| [Mantis](https://github.com/input-output-hk/mantis) | *Deprecated with Agharta Upgrade* |
-| [Mist Classic](https://github.com/ethereumproject/mist) | *Obsolete* |
-| [Multi-Geth](https://github.com/multi-geth/multi-geth) | Current |
-| [Parity Ethereum](https://github.com/paritytech/parity-ethereum) | Current |
 
 ## Ethereum Classic Blockchain Utilities
 
