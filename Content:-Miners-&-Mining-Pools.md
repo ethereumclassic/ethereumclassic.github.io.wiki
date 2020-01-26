@@ -1,5 +1,5 @@
 # ETC Participants
-## Miners & Mining Pools
+## >Miners & Mining Pools
 
 ## Mining Software
 
