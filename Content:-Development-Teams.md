@@ -2,7 +2,7 @@
 Ethereum Classic is a decentralized development ecosystem which means there is no 'official' team or formal hierarchy. This global development community is a permissionless 'do-ocracy', where anyone can participate. Individuals and teams choose tasks for themselves and execute them. We collectively establish [rough consensus](https://en.wikipedia.org/wiki/Rough_consensus) through the [Ethereum Classic Improvement Proposal (ECIP)](https://ecips.ethereumclassic.org/) process.
 
 ## Development Teams
-This is a list of prominent teams that have contributed to Ethereum Classic since the project's genesis block on July 30, 2015. The ETC community is grateful for all protocol development efforts. If your team is not listed and deserves attribution, please reach out to the community via the [ETC discord](https://discordapp.com/invite/HW4GckH).
+This is a list of prominent teams that have contributed to Ethereum Classic since the project's genesis block on July 30, 2015. The ETC community is grateful for all protocol development efforts.
 
 | Year | Team Name | Twitter | Status | Repository |
 | --- |:---:| :---:| :---:| --- |
@@ -19,6 +19,8 @@ This is a list of prominent teams that have contributed to Ethereum Classic sinc
 | 2019 | [ETC Core](https://etccore.io/) | [@etc_core](https://twitter.com/etc_core) | Active | [source code](https://github.com/etclabscore) |
 | 2019 | [Hyperledger](https://hyperledger.org/) | [@Hyperledger](https://twitter.com/Hyperledger) | Active | [source code](https://github.com/ChainSafe/besu) |
 | 2019 | [Second State](https://www.secondstate.io/) | [@secondstateinc](https://twitter.com/secondstateinc) | Active | [source code](https://github.com/second-state) |
+
+_Note:_ If your team is not listed and deserves attribution, please reach out to the community via the [ETC discord](https://discordapp.com/invite/HW4GckH).
 
 # ECIPs
 [https://ecips.ethereumclassic.org/](https://ecips.ethereumclassic.org/)
