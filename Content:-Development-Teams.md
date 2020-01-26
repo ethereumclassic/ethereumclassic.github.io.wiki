@@ -5,7 +5,7 @@ Ethereum Classic is a decentralized development ecosystem which means there is n
 This is a list of prominent teams that have contributed to Ethereum Classic since the project's genesis block on July 30, 2015. The ETC community is grateful for all protocol development efforts.
 
 | Year | Team Name | Twitter | Status | Repository |
-| --- |:---:| :---:| :---:| --- |
+| --- | --- | --- | :---: | --- |
 | 2015 | [Ethereum Foundation](https://ethereum.org/) | [@ethereum](https://twitter.com/ethereum) | Active | [source code](https://github.com/ethereum/) |
 | 2016 | [ETC Consortium](https://etcconsortium.org/) | [@ETCConsortium](https://twitter.com/ETCConsortium) | Active | |
 | 2016 | [ETCDEV](https://etcdevteam.com/) | [@getemerald](https://twitter.com/getemerald) | Active | [source code](https://github.com/ETCDEVTeam/) |
