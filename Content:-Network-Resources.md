@@ -1,4 +1,4 @@
-# Resources
+# Ethereum Classic
 
 ## Ethereum Virtual Machine Networks
 
