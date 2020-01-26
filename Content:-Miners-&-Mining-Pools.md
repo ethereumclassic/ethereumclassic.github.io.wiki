@@ -60,7 +60,7 @@ Optimization: [minerOS Miner Butler](http://www.mineros.cn/#/home)
 - [MiningFrance](https://etc.miningfrance.io/)
 - [MiningPoolHub](https://ethereum-classic.miningpoolhub.com/)
 - [Mole-Pool](http://mole-pool.net/)
-- [Myminers](https://etc.myminers.org/)https://etc.miningfrance.io/
+- [Myminers](https://etc.myminers.org/)
 - [MyPool](https://etc.mypool.online/#/)
 - [Nanopool](https://etc.nanopool.org/)
 - [NLpool](http://etc.nlpool.nl/)
