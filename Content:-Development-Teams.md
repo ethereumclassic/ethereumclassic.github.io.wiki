@@ -20,7 +20,7 @@ This is a list of prominent teams that have contributed to Ethereum Classic sinc
 | 2019 | [Hyperledger](https://hyperledger.org/) | [@Hyperledger](https://twitter.com/Hyperledger) | Active | [source code](https://github.com/ChainSafe/besu) |
 | 2019 | [Second State](https://www.secondstate.io/) | [@secondstateinc](https://twitter.com/secondstateinc) | Active | [source code](https://github.com/second-state) |
 
-_Note:_ If your team is not listed and deserves attribution, please reach out to the community via the [ETC discord](https://discordapp.com/invite/HW4GckH).
+_Note:_ If your team deserves attribution, please reach out to the community via the Ethereum Classic [discord](https://discordapp.com/invite/HW4GckH).
 
 # ECIPs
 [https://ecips.ethereumclassic.org/](https://ecips.ethereumclassic.org/)
