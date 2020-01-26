@@ -19,3 +19,5 @@ Optimization: [minerOS Miner Butler](http://www.mineros.cn/#/home)
 ## Mining Pools
 
 source: [MiningPoolStats.stream](https://miningpoolstats.stream/ethereumclassic)
+
+Full List: https://github.com/gitr0n1n/MasterList-EthereumClassic
