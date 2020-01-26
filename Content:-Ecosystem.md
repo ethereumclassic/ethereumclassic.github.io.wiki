@@ -1,33 +1,127 @@
-# Ethereum Classic
+# Ethereum Classic Ecosystem
+## >Dapps
 
-## Brand
-| Ethereum Classic |
-| --- |
-| <img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ethereum_Classic_Logo.svg/800px-Ethereum_Classic_Logo.svg.png"> |
-| website: *https://ethereumclassic.org* |
-| source code repository: *https://github.com/ethereumclassic* |
-| ticker symbol: *ETC* |
+- [Alien Farm](https://alienfarm.highlander.network/)
+- [Arena Racing](https://arena.highlander.network/)
+- [GitCoin](https://gitcoin.co/) *coming soon*
+- [OriginalMy](https://originalmy.com/)
+- [wETC](https://wetc.app/)
+- many more planned for 2020...
+
+Note: If your dapp is not listed, please reach out to the community via the Ethereum Classic [Discord](https://discordapp.com/invite/HW4GckH).
 
 
+## >DeFi Dashboards and Protocols
+
+- [Commonwealth](https://commonwealth.gg)
+- [Saturn Protocol](https://www.saturn.network/)
+- [Uniswap](https://uniswap.io) *coming soon*
+- many more planned for 2020...
+
+## >Centralized Exchanges
+
+- [55](https://www.55.com/exchange?symbol=ETCBTC&site=B)
+- [Baobi](https://www.baobi.com/en/trade?c=ETC%2FUSDT)
+- [BCex](https://www.bcex.ca/trade/etc_usdt)
+- [Bibox](https://www.bibox.com/exchange?coinPair=ETC_USDT)
+- [Binance](https://www.binance.com/en/trade/ETC_USDT)
+- [Bisq](https://bisq.network/markets/?currency=etc_btc)
+- [Bit-Z](https://www.bit-z.com/exchange/etc_btc)
+- [Bitfinex](https://www.bitfinex.com/t/ETCUSD)
+- [Bitforex](https://www.bitforex.com/en/spot/etc_usdt)
+- [Bithumb](https://en.bithumb.com/trade/order/ETC)
+- [Bittrex](https://international.bittrex.com/Market/Index?MarketName=USD-ETC)
+- [Catex](https://www.catex.io/trading/ETC/BTC)
+- [Coinbase Pro](https://pro.coinbase.com/trade/ETC-USD)
+- [Coinbene](https://www.coinbene.com/exchange/en_US/ETCUSDT)
+- [Coineal](https://hk.coineal.com/trade_center.html?s=etc-btc#en_US)
+- [CoinEgg](https://trade.coinegg.com/trade/etc_btc)
+- [CoinEx](https://www.coinex.com/exchange?currency=usdt&dest=etc)
+- [CoinOne](https://coinone.co.kr/exchange/trade/etc/krw)
+- [Coinsbit](https://coinsbit.io/trade/ETC_BTC)
+- [CoinSuper](https://www.coinsuper.com/trade?symbol=ETC%2FUSD)
+- [CoinTiger](https://www.cointiger.com/en-us/#/trade_pro?coin=etc_btc)
+- [Digifinex](https://www.digifinex.com/en-ww/trade/USDT/ETC)
+- [EXX](https://www.exx.com/tradeCoding/etc_usdt)
+- [HBG](https://www.hbg.com/en-us/exchange/etc_usdt/)
+- [HitBTC](https://hitbtc.com/ETC-to-BTC)
+- [IDAX](https://www.idax.pro/exchange?pairname=ETC_USDT)
+- [IDCM](https://www.idcm.io/trading/ETC_USDT)
+- [Korbit](https://www.korbit.co.kr/markets/?market=etc-krw)
+- [Kraken](https://trade.kraken.com/markets/kraken/etc/usd)
+- [LBank](https://www.lbank.info/exchange.html#/etc/btc)
+- [Multiswap](https://multiswap.io/)
+- [OKex](https://www.okex.com/market?product=etc_usdt)
+- [P2PB2B](https://p2pb2b.io/trade/ETC_BTC)
+- [Poloniex](https://poloniex.com/exchange#btc_etc)
+- [Upbit](https://sg.upbit.com/exchange?code=CRIX.UPBIT.USDT-ETC)
+- [ZB](https://trans.zb.com/markets/etcbtc)
 
 
-## Developer Tools
+## >Decentralized Exchanges
 
-- [BUIDL IDE](https://buidl.secondstate.io/etc) - Second State BUIDL IDE is a web-based IDE that requires no software download or install. It provides a one-stop development and deployment environment for smart contract and dapp developers.
-- [Dappkit](https://dappkit.io/) - A ledger-agnostic, high-performance infrastructure and libraries for developers to build and scale decentralized applications. In short, collaborative Firebase for Dapps.
-- [Embark Framework](https://github.com/embark-framework/embark) - Framework for serverless Decentralized Applications using Ethereum, IPFS and other platforms.
-- [Emerald Platform](https://github.com/ETCDEVTeam/emerald-platform) - Platform for building Dapps for ETC blockchain.
-- [ESerialize](https://eserialize.com/?input=string&output=hex) - The goal of this module is to provide easy functions to serialize and deserialize data for the Ethereum Stack.
-- [Ethereum JSON-RPC API](https://github.com/etclabscore/ethereum-json-rpc-specification) - A specification of JSON-RPC methods that an EVM-based blockchain client must implement.
-- [Eth Fiddle](https://ethfiddle.com/) - Online editor for smart contracts.
-- [EVM-LLVM](https://github.com/etclabscore/evm_llvm) - Not only can developers use a large scope of programming languages (Rust for smart contracts!) other than Solidity to target the Ethereum Virtual Machine (EVM), they can also immediately benefit from various development tools built around LLVM infrastructure.
-- [Ganache](https://truffleframework.com/ganache) - Personal Ethereum blockchain to run tests.
-- [Jade Suite](https://jade.builders/) - The Jade suite of tools empowers developers to create peer-to-peer decentralized applications on top of EVM-based blockchains like Ethereum Classic.
-- [Mythx](https://mythx.io/) - MythX is the premier security analysis service for Ethereum smart contracts. Our mission is to ensure development teams avoid costly errors and make Ethereum a more secure and trustworthy platform.
-- [Open-RPC](https://open-rpc.org/) - The OpenRPC Specification defines a standard, programming language-agnostic interface description for JSON-RPC 2.0 APIs.
-- [OpenZeppelin](https://openzeppelin.org/) - Battle-tested framework of secure, reusable smart contracts.
-- [Quorum](https://www.goquorum.com/) - Quorum is an open source blockchain platform that combines the innovation of the public Ethereum community with enhancements to support enterprise needs.
-- [Remix Online IDE](https://remix.ethereum.org/) - A useful in-browser IDE that can compile and publish smart contracts to various Ethereum networks. Includes a linter.
-- [SOLL](https://github.com/second-state/soll) - The LLVM compiler is finally coming to Solidity. With it, we can easily create smart contracts across multiple blockchain VMs. The EVM on Ethereum Classic and ETH 2.0's eWASM are among the first we support.
-- [Sputnikvm](https://github.com/ETCDEVTeam/sputnikvm) - SputnikVM is an open source standalone implementation of Ethereum Virtual Machine (EVM). It aims to be an efficient, pluggable virtual machine for different Ethereum-based blockchains.
-- [Truffle Suite](https://www.trufflesuite.com/) - A world class development environment, testing framework and asset pipeline for blockchains using the Ethereum Virtual Machine (EVM), aiming to make life as a developer easier.
+- [Saturn](https://www.saturn.network/)
+
+
+## >Instant Exchanges
+
+- [AnyCoinDirect](https://anycoindirect.eu/en)
+- [Bitladon](https://www.bitladon.com/)
+- [Changelly](https://changelly.com/)
+- [ChangeNow](https://changenow.io/)
+- [CoinDirect](https://www.coindirect.com/)
+- [Coinmerce](https://coinmerce.io/)
+- [Exolix](https://exolix.com/)
+- [FixedFloat](https://fixedfloat.com/)
+- [GoDex](https://godex.io/)
+- [Switchain](https://www.switchain.com)
+
+Note: If your exchange is not listed, please reach out to the community via the Ethereum Classic [Discord](https://discordapp.com/invite/HW4GckH).
+
+## >Ethereum Classic Wallets
+
+### Browser Wallets
+
+- Interactive Browser Wallets: can be used as stand-alone wallets and as interfaces to connect through a web3 wallet or hardware wallet. *Not Recommended:* Keystores & Paper Wallets can be generated from these interfaces.
+- Stand-alone Browser Wallets: are dedicated browser wallet with no downloads designed for desktop or mobile use.
+- Web3 Wallets: are browser extensions for interacting with DApps built on Ethereum based networks.
+
+| Interactive | Stand-Alone | Web3 |
+| :---: | :---: | :---: |
+| [MyCrypto](https://www.mycrypto.com) | [Portis](https://www.portis.io/) | [MetaMask](https://metamask.io/) |
+| [MyEtherWallet](https://www.myetherwallet.com) | [Squarelink](https://squarelink.com/) | [Nifty Wallet](https://github.com/poanetwork/nifty-wallet) |
+|  |  | [Opera](https://www.opera.com/crypto) |
+|  |  | [Saturn Wallet](https://www.saturn.network/blog/saturn-wallet-user-manual/) |
+
+### Hardware Wallet
+
+are secure wallets designed for long term storage.
+
+- [Bitski](https://www.bitski.com/)
+- [Ledger](https://shop.ledger.com/)
+- [SafePal](https://www.safepal.io/)
+- [Trezor](https://trezor.io/)
+
+### Software Wallets
+
+for Desktop or Mobile devices.
+
+- [AToken](https://www.atoken.com/)
+- [Alpha Wallet](https://alphawallet.com/)
+- [Atomic Wallet](https://atomicwallet.io/)
+- [Button Wallet](https://buttonwallet.com/)
+- [Citowise](https://citowise.com/)
+- [Cobo](https://cobo.com/)
+- [Coinbase Wallet](https://wallet.coinbase.com/)
+- [Coinomi](https://www.coinomi.com/)
+- [Cryptonator](https://www.cryptonator.com/)
+- [Emerald Wallet](https://emeraldpay.io/)
+- [Ethos](https://www.ethos.io/universal-wallet/)
+- [Exodus](https://www.exodus.io/)
+- [Guarda](https://guarda.co/)
+- [Infinito Wallet](https://www.infinitowallet.io/)
+- [Jaxx](https://jaxx.io/)
+- [Ownbit](https://ownbit.io/)
+- [Trust Wallet](https://trustwallet.com/)
+
+Note: If your wallet is not listed, please reach out to the community via the Ethereum Classic [Discord](https://discordapp.com/invite/HW4GckH).
