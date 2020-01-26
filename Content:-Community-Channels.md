@@ -12,4 +12,4 @@
 - Twitter: [China](https://twitter.com/EthereumChina), [China](https://twitter.com/ETCChina), [English](https://twitter.com/EthereumClassic), [English](https://twitter.com/eth_classic), [Español](https://twitter.com/ethclassicesp), [German](https://twitter.com/GermanyEtc), [Italia](https://twitter.com/etcitalia), [Korea](https://twitter.com/etckorea1), [Korea](https://twitter.com/ethclassic_kor), [Japan](https://twitter.com/ETCJapan), [Netherlands](https://twitter.com/etcnetherlands), [Pilipinas](https://twitter.com/ETC_Philippines), [Sri Lanka](https://twitter.com/etcSriLanka), [Viet Nam](https://twitter.com/ETCVietNam)
 - QQ: ETC Asia-769408114.
 
-Note: If your team is not listed and deserves attribution, please reach out to the community via the Ethereum Classic [discord](https://discordapp.com/invite/HW4GckH).
+Note: If your community channel is not listed, please reach out to the community via the Ethereum Classic [discord](https://discordapp.com/invite/HW4GckH).
