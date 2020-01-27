@@ -1,60 +1,59 @@
 # Ethereum Classic Ecosystem
-## >Dapps
+
+## Active Dapps
 
 - [Alien Farm](https://alienfarm.highlander.network/)
 - [Arena Racing](https://arena.highlander.network/)
-- [GitCoin](https://gitcoin.co/) *coming soon*
+- [Commonwealth](https://commonwealth.gg)
+- [GitCoin](https://gitcoin.co/)
+- [ONEX Network](https://onex.network/)
 - [OriginalMy](https://originalmy.com/)
+- [Stampery](https://stampery.com/)
+- [ePOC](https://etc.poc35.co/)
+- [Portal.Network](https://www.portal.network/)
 - [wETC](https://wetc.app/)
-- many more planned for 2020...
 
 Note: If your dapp is not listed, please reach out to the community via the Ethereum Classic [Discord](https://discordapp.com/invite/HW4GckH).
 
 
-## >DeFi Dashboards and Protocols
-
-- [Commonwealth](https://commonwealth.gg)
-- [Saturn Protocol](https://www.saturn.network/)
-- [Uniswap](https://uniswap.io) *coming soon*
-- many more planned for 2020...
-
-## >Centralized Exchanges
+## Centralized Exchanges
 
 - [Binance](https://www.binance.com/en/trade/ETC_USDT)
-- [Bitfinex](https://www.bitfinex.com/t/ETCUSD)
-- [Bithumb](https://en.bithumb.com/trade/order/ETC)
-- [Bittrex](https://international.bittrex.com/Market/Index?MarketName=USD-ETC)
+- [Binance US](https://www.binance.us/en/trade/ETC_USD)
+- [Bitfinex](https://www.bitfinex.com/t/ETC:USD)
+- [Bithumb](https://www.bithumb.com/trade/order/ETCKRW)
+- [Bittrex](https://bittrex.com/Market/Index?MarketName=USD-ETC)
 - [Coinbase Pro](https://pro.coinbase.com/trade/ETC-USD)
-- [HitBTC](https://hitbtc.com/ETC-to-BTC)
+- [Gate.io](https://gate.io/trade/etc_usdt)
+- [HitBTC](https://hitbtc.com/ETC-to-USDT)
+- [Huobi Global](https://www.hbg.com/en-us/exchange/etc_usdt/)
+- [Huobi Korea](https://www.huobi.co.kr/en-US/exchange/etc_usdt/)
 - [Kraken](https://trade.kraken.com/markets/kraken/etc/usd)
-- [OKex](https://www.okex.com/market?product=etc_usdt)
-- [Poloniex](https://poloniex.com/exchange#btc_etc)
-- [Upbit](https://sg.upbit.com/exchange?code=CRIX.UPBIT.USDT-ETC)
+- [Kucoin](https://www.kucoin.com/trade/ETC-USDT)
+- [OKCoin](https://www.okcoin.com/spot/trade#product=etc_usd)
+- [OKEx](https://www.okex.com/market?product=etc_usdt)
+- [OKEx Korea](https://okex.co.kr/kr/view/trade/order)
+- [Poloniex](https://poloniex.com/exchange#usdt_etc)
+- [Upbit](https://upbit.com/exchange?code=CRIX.UPBIT.KRW-ETC)
+- [Yobit](https://yobit.net/en/trade/ETC/BTC)
 
 
-## >Decentralized Exchanges
+## Decentralized Exchanges
 
 - [Bisq](https://bisq.network/markets/?currency=etc_btc)
-- [IDAX](https://www.idax.pro/exchange?pairname=ETC_USDT)
+- [exnce](https://exnce.com/)
 - [Saturn](https://www.saturn.network/)
 
 
-## >Instant Exchanges
+## Instant Exchanges
+*Note:* These have worse rates than Centralized Exchanges.
 
-- [AnyCoinDirect](https://anycoindirect.eu/en)
-- [Bitladon](https://www.bitladon.com/)
 - [Changelly](https://changelly.com/)
 - [ChangeNow](https://changenow.io/)
-- [CoinDirect](https://www.coindirect.com/)
-- [Coinmerce](https://coinmerce.io/)
-- [Exolix](https://exolix.com/)
-- [FixedFloat](https://fixedfloat.com/)
-- [GoDex](https://godex.io/)
-- [Switchain](https://www.switchain.com)
 
 Note: If your exchange is not listed, please reach out to the community via the Ethereum Classic [Discord](https://discordapp.com/invite/HW4GckH).
 
-## >Ethereum Classic Wallets
+## Ethereum Classic Wallets
 
 ### Browser Wallets
 
