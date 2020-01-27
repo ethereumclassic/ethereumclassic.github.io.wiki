@@ -20,46 +20,22 @@ Note: If your dapp is not listed, please reach out to the community via the Ethe
 
 ## >Centralized Exchanges
 
-- [55](https://www.55.com/exchange?symbol=ETCBTC&site=B)
-- [Baobi](https://www.baobi.com/en/trade?c=ETC%2FUSDT)
-- [BCex](https://www.bcex.ca/trade/etc_usdt)
-- [Bibox](https://www.bibox.com/exchange?coinPair=ETC_USDT)
 - [Binance](https://www.binance.com/en/trade/ETC_USDT)
-- [Bisq](https://bisq.network/markets/?currency=etc_btc)
-- [Bit-Z](https://www.bit-z.com/exchange/etc_btc)
 - [Bitfinex](https://www.bitfinex.com/t/ETCUSD)
-- [Bitforex](https://www.bitforex.com/en/spot/etc_usdt)
 - [Bithumb](https://en.bithumb.com/trade/order/ETC)
 - [Bittrex](https://international.bittrex.com/Market/Index?MarketName=USD-ETC)
-- [Catex](https://www.catex.io/trading/ETC/BTC)
 - [Coinbase Pro](https://pro.coinbase.com/trade/ETC-USD)
-- [Coinbene](https://www.coinbene.com/exchange/en_US/ETCUSDT)
-- [Coineal](https://hk.coineal.com/trade_center.html?s=etc-btc#en_US)
-- [CoinEgg](https://trade.coinegg.com/trade/etc_btc)
-- [CoinEx](https://www.coinex.com/exchange?currency=usdt&dest=etc)
-- [CoinOne](https://coinone.co.kr/exchange/trade/etc/krw)
-- [Coinsbit](https://coinsbit.io/trade/ETC_BTC)
-- [CoinSuper](https://www.coinsuper.com/trade?symbol=ETC%2FUSD)
-- [CoinTiger](https://www.cointiger.com/en-us/#/trade_pro?coin=etc_btc)
-- [Digifinex](https://www.digifinex.com/en-ww/trade/USDT/ETC)
-- [EXX](https://www.exx.com/tradeCoding/etc_usdt)
-- [HBG](https://www.hbg.com/en-us/exchange/etc_usdt/)
 - [HitBTC](https://hitbtc.com/ETC-to-BTC)
-- [IDAX](https://www.idax.pro/exchange?pairname=ETC_USDT)
-- [IDCM](https://www.idcm.io/trading/ETC_USDT)
-- [Korbit](https://www.korbit.co.kr/markets/?market=etc-krw)
 - [Kraken](https://trade.kraken.com/markets/kraken/etc/usd)
-- [LBank](https://www.lbank.info/exchange.html#/etc/btc)
-- [Multiswap](https://multiswap.io/)
 - [OKex](https://www.okex.com/market?product=etc_usdt)
-- [P2PB2B](https://p2pb2b.io/trade/ETC_BTC)
 - [Poloniex](https://poloniex.com/exchange#btc_etc)
 - [Upbit](https://sg.upbit.com/exchange?code=CRIX.UPBIT.USDT-ETC)
-- [ZB](https://trans.zb.com/markets/etcbtc)
 
 
 ## >Decentralized Exchanges
 
+- [Bisq](https://bisq.network/markets/?currency=etc_btc)
+- [IDAX](https://www.idax.pro/exchange?pairname=ETC_USDT)
 - [Saturn](https://www.saturn.network/)
 
 
