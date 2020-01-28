@@ -1,5 +1,5 @@
-Mining Pools
-source: MiningPoolStats.stream
+ETC TIMELINE
+A brief history of the events that created and defined Ethereum Classic.
 
 * JULY 30 2015. Ethereum Launches. Vitalik Buterin and The Ethereum Foundation create the first blockchain-based turing-complete smart contract platform
 
