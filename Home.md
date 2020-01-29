@@ -7,3 +7,13 @@ For simplicity, please suggest *additions and deletions* against the [develop br
 The [content management kanban](https://github.com/ethereumclassic/ethereumclassic.github.io/projects/2) can be used to coordinate efforts.
 
 Some discussion is also happening in this [issue](https://github.com/ethereumclassic/ethereumclassic.github.io/issues/267) as well as the #ethereumclassicwebsite discord channel.
+
+---
+
+Proposed new structure
+
+* Home
+* Knowledge
+* ... ?
+
+(Please edit) 
