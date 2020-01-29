@@ -10,10 +10,14 @@ Some discussion is also happening in this [issue](https://github.com/ethereumcla
 
 ---
 
-Proposed new structure
+Proposed new content structure
 
 * Home
 * Knowledge
+  * EVM
+  * The DAO
+* Teams
+  * ...
 * ... ?
 
 (Please edit) 
