@@ -12,7 +12,7 @@ Some discussion is also happening in this [issue](https://github.com/ethereumcla
 
 Proposed new content structure
 
-* Ethereum Classic (home/landing page)
+* Ethereum Classic (Note: home/landing page)
 * Knowledge
   * What is Ethereum Classic?
   * What is Ether (ETC)?
