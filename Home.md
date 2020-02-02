@@ -24,9 +24,9 @@ Proposed new content structure
   * Dapps & Protocols
   * Exchanges
   * Wallets
-* Media & Press
 * Development
   * Tutorials
   * Network Resources
   * Development Tools
   * Development Teams
+* Media & Press
