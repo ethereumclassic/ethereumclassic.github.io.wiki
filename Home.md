@@ -1,1 +1,5 @@
-Welcome to the ethereumclassic.github.io wiki!
+sitemap: https://ethereumclassic.org
+
+# Landing Page
+
+insert content
