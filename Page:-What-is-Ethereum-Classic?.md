@@ -1,6 +1,8 @@
 # What is Ethereum Classic?
 
+
 New to Ethereum Classic? You’re in the right place. Let’s start with the big picture.
+
 
 **Ethereum Classic is the foundation for a new era of the internet:**
 * An internet where money and payments are built in.
@@ -8,11 +10,16 @@ New to Ethereum Classic? You’re in the right place. Let’s start with the big
 * An internet where everyone has access to an open financial system.
 * An internet built on neutral, open-access infrastructure, controlled by no company or person.
 
-### The Ethereum project is the world’s leading programmable blockchain project.
 
-At the time of writing, the Ethereum project consists of multiple Ethereum Virtual Machines (or "EVM"), often referred to as "chains". Launched on July 30th 2015, **Ethereum Classic is the original chain** of the Ethereum project.
+**The Ethereum project is the world’s leading programmable blockchain project.**
+
+At the time of writing, the Ethereum project consists of multiple Ethereum Virtual Machines (or "EVM"), often referred to as "chains".
+
+
+**Launched on July 30th 2015, Ethereum Classic is the original chain of the Ethereum project.**
 
 Like other blockchains, Ethereum Classic has a native cryptocurrency called Ether (ETC). ETC is digital money. If you’ve heard of Bitcoin, ETC has many of the same features. It is purely digital, and can be sent to anyone anywhere in the world instantly. The supply of ETC isn’t controlled by any government or company - it is decentralized, and it is scarce. You can review ETC's predictable and transparent monetary policy here (ECIP-1017). People all over the world use ETC to make payments, as a store of value, or as collateral. 
+
 
 **But unlike first generation blockchains, Ethereum Classic can do much more.** Ethereum Classic is programmable, which means that developers can use it to build new kinds of applications.
 
