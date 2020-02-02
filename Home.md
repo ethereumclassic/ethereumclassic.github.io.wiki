@@ -14,9 +14,9 @@ Proposed new content structure
 
 * Ethereum Classic (home/landing page)
 * Knowledge
-  * What is Ethereum Classic? (Elevator Pitch)
-  * What is Ether (ETC)? (One Pager)
-  * Learn about Ethereum Classic (wiki)
+  * What is Ethereum Classic?
+  * What is Ether (ETC)?
+  * Learn about Ethereum Classic
   * Historic Timeline & Roadmap
   * User Guides & Resources
   * Community Channels
