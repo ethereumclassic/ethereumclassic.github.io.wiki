@@ -1,5 +1,6 @@
 sitemap: https://ethereumclassic.org
 
-# Landing Page
+# Ethereum Classic
+Landing Page
 
 insert content
