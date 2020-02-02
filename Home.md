@@ -12,12 +12,21 @@ Some discussion is also happening in this [issue](https://github.com/ethereumcla
 
 Proposed new content structure
 
-* Home
+* Ethereum Classic (home/landing page)
+* What is Ethereum Classic? (Elevator Pitch)
+* What is Ether (ETC)? (One Pager)
+* Use Ethereum Classic
+  * Dapps & Protocols
+  * Exchanges
+  * Wallets
+* Media & Press
 * Knowledge
-  * EVM
-  * The DAO
-* Teams
-  * ...
-* ... ?
-
-(Please edit) 
+  * Learn about Ethereum Classic (wiki)
+  * Historic Timeline & Roadmap
+  * User Guides & Resources
+  * Community Channels
+* Development
+  * Tutorials
+  * Network Resources
+  * Development Tools
+  * Development Teams
