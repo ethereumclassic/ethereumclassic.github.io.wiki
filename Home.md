@@ -10,7 +10,7 @@ Some discussion is also happening in this [issue](https://github.com/ethereumcla
 
 ---
 
-Proposed new content structure
+Proposed new content structure - by gitr0n1n
 
 * Ethereum Classic (Note: home/landing page)
 * Knowledge
